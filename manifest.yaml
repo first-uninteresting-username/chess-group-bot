@@ -1,13 +1,13 @@
 display_information:
   name: chess-welcome-bot
-  description: Welcomes people who join #chess and invites them to the ping group.
+  description: "Welcomes people who join #chess and invites them to the ping group."
 features:
   bot_user:
     display_name: chess-welcome-bot
     always_online: true
   slash_commands:
     - command: /chess-invite
-      description: Post a Join button for the chess ping group in #chess
+      description: "Post a Join button for the chess ping group in #chess"
       should_escape: false
 oauth_config:
   scopes:
