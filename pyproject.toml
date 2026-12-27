@@ -1,0 +1,9 @@
+[project]
+name = "chess-welcome-bot"
+version = "0.1.0"
+description = "A Slack bot that welcomes people who join #chess on Hack Club."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "slack-bolt>=1.30.0",
+]
