@@ -1,9 +1,9 @@
 display_information:
-  name: chess-welcome-bot
-  description: "Welcomes people who join #chess and invites them to the ping group."
+  name: chess-group-bot
+  description: "Lets people in #chess join the ping group."
 features:
   bot_user:
-    display_name: chess-welcome-bot
+    display_name: chess-group-bot
     always_online: true
   slash_commands:
     - command: /chess-invite
@@ -12,16 +12,11 @@ features:
 oauth_config:
   scopes:
     bot:
-      - channels:read # receive member_joined_channel in public channels
-      - chat:write # post the greeting
+      - chat:write # post the Join button
       - commands # the /chess-invite command
-      - users:read # tell people apart from bots
       - usergroups:read # see who is already in the ping group
       - usergroups:write # add people who click Join to the ping group
 settings:
-  event_subscriptions:
-    bot_events:
-      - member_joined_channel
   interactivity:
     is_enabled: true # the Join button
   socket_mode_enabled: true
